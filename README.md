@@ -54,7 +54,7 @@ Cada resultado del chip se compara con una **referencia clásica** que sí sabem
 | `kicked_ising_1d_heron_10q_ruido.ipynb` | Kicked Ising en 10 qubits: cadena de menor error, referencia exacta, simulación con el ruido del chip y trabajo para el chip | Sí (con `ENVIAR = True`) |
 | `Plots_Kicked_v2.ipynb` | Recupera los seis trabajos del kicked (25, 50 y 100 qubits; TREX y ZNE), dibuja las figuras y exporta los CSV para el semáforo | No (solo descarga resultados; necesita la cuenta de IBM) |
 | `Referencias_clasicas_heron2D.ipynb` | Extensión a la red heavy-hex completa (156 qubits): circuito, cono de luz exacto hasta 5 pasos, propagación de Pauli y presupuesto de QPU. **Preparado, no ejecutado en hardware** | No (`ENVIAR = False`) |
-| `[kicked_ising_solo_qpu.ipynb]` | Envío del kicked de 25, 50 y 100 qubits: confirmar nombre y que se sube | Sí |
+| `[kicked_ising_solo_qpu.ipynb]` | Envío del kicked de 25, 50 y 100 qubits | Sí |
 
 ### Datos
 
