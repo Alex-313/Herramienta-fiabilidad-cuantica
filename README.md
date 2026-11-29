@@ -75,10 +75,6 @@ Cada resultado del chip se compara con una **referencia clásica** que sí sabem
 Todos los CSV usan el formato común del equipo:
 `N, theta_h (o h), pasos, sitio, configuracion, valor, error, id_trabajo` (y `observable` cuando hace falta).
 
-**Dos cosas que hay que arreglar antes de subir:**
-
-- Cuatro ficheros de datos tienen extensión `.xls` pero son CSV de texto (`cadena_heron_10q`, `sim_ruido_heron_10q`, `hardware_heron_10q`, `resultados_hw_trotter_h_05`). Hay que renombrarlos a `.csv`: con `.xls` los notebooks no los encuentran.
-- El semáforo lee `resultados_hw_trotter.csv`, pero el notebook del Trotter escribe `resultados_hw_trotter_h_05.csv`. O se renombra el fichero o se cambia `archivo` en `CASOS`.
 
 ## Cómo reproducirlo
 
