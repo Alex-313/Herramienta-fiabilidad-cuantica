@@ -1,7 +1,7 @@
 # Semáforo de fiabilidad: ¿cuándo podemos fiarnos de un ordenador cuántico?
 
 **Qiskit Fall Fest Madrid 2026 · Track 3 avanzado (BasQ × IBM Quantum): simulación hamiltoniana**
-Equipo: `[NOMBRES DEL EQUIPO]`
+Equipo 1: `[Carlos Bautista Merina, Iván Camacho Moya, Mario Córdoba Burgueño, Pablo Flores Álvarez, David González Molero, Mario del Rio Perez Agua, Alexandra Wightman Moreno.]`
 
 ---
 
@@ -18,7 +18,6 @@ Cada resultado del chip se compara con una **referencia clásica** que sí sabem
 
 ## Resultados principales
 
-> ⚠️ **Cifras del kicked Ising pendientes de confirmar.** Las de los puntos 1, 4 y 5 proceden de la primera ejecución (ZNE en 25 y 50 qubits, TREX en 100). El semáforo v4 analiza las dos técnicas en los tres tamaños: tras ejecutarlo con los CSV de `Plots_Kicked_v2.ipynb`, comprobadlas contra `semaforo_resumen.csv`. Las cifras del Trotter con $h = 0{,}5$ sí están comprobadas contra `resultados_hw_trotter_h_05.csv`.
 
 1. **Las barras de error no dicen cuánto se equivoca el chip.**
    - Trotter, $h = 0{,}5$, paso 22 ($t = 4{,}4$), con ZNE: el chip da $M_z = 0{,}637 \pm 0{,}010$ (declara un 1,6 % de error). El Trotter ideal vale $0{,}736$: se equivoca un **13,4 %**, a 9 barras de error.
@@ -42,7 +41,7 @@ Cada resultado del chip se compara con una **referencia clásica** que sí sabem
 
 ## Estructura del repositorio
 
-> Los nombres son los de los ficheros revisados. Lo marcado con `[...]` no estaba entre ellos: confirmad antes de subir.
+
 
 ### Notebooks
 
@@ -157,14 +156,14 @@ La *profundidad fiable* es el último paso antes del primer punto rojo, sin cont
 
 ## Código reutilizado
 
-> `[COMPLETAR tras comparar con el material de la organización]`
+
 
 - **Material del reto:** `[nombre del notebook tutorial que proporcionó IBM en el evento]`. De él proceden `[funciones o celdas concretas; previsiblemente tfim_hamiltonian, trotter_evolution_circuit y magnetization_op de los notebooks del Trotter: confirmar]`.
 - **Documentación y tutoriales de Qiskit:** la construcción de la evolución de Trotter con `PauliEvolutionGate` y `LieTrotter`, la configuración de `EstimatorV2` (TREX, twirling, desacoplamiento dinámico y ZNE) y el modelo de ruido a partir de la calibración del backend (`qiskit_aer.noise.device`).
 - **Circuito del kicked Ising:** sigue la definición de Kim et al. (2023), con la descomposición $R_{ZZ}(-\pi/2) = \mathrm{CZ}\,(S^\dagger \otimes S^\dagger)$ para usar una sola CZ por enlace.
 - **Propagación de Pauli:** biblioteca `pauli-prop`. El método es el de Begušić y Chan (arXiv:2306.16372); no se usa su código.
 - **Curvas publicadas:** el notebook 2D contrasta con las figuras 1 y 2 de Dalla Torre y Roses (arXiv:2308.01339), leídas del PDF.
-- **Campo medio disipativo** de Dalla Torre y Roses: `[en los notebooks revisados figura como pendiente, no implementado. Dejad esta línea solo si hay un notebook que lo implemente]`.
+
 
 ## Uso de inteligencia artificial
 
@@ -186,9 +185,8 @@ Hemos usado asistentes de IA durante el hackathon. Lo detallamos para que quede 
 - **Semáforo.** La idea del detector de mentiras es del equipo. Claude revisó el notebook, corrigió errores (textos sobre $\cos\theta_h$ y el control $\theta_h = 0$, cifras mezcladas de $M_z$ y $\langle Z_0Z_1\rangle$, ejes de las figuras del kicked) y produjo `Plots_Kicked_v2.ipynb` y `entrega_semaforo_fiabilidad_v4.ipynb`: dos técnicas por cadena, cota de la barra de $M_z$ con correlación total, caso del qubit central y eliminación de los tokens del notebook. Los probó con un servicio de IBM simulado y datos sintéticos, no con nuestros trabajos reales.
 - **Presentación y defensa.** Diapositivas con guion y una guía en PDF sobre el semáforo, con las limitaciones que hay que reconocer.
 - **README.** Contraste de este documento con los notebooks y los CSV: nombres de ficheros, identificadores de trabajo, segundos de QPU, chip de cada experimento y las cifras del Trotter con $h = 0{,}5$, recalculadas a partir del CSV. El resultado 6 y el párrafo de la cadena de 10 qubits los calculó Claude en esa revisión.
-- **Líneas exploradas que no forman parte de la entrega:** modos cero en una unión en Y sobre heavy-hex, una prueba A/B sobre las puertas X que añade el transpilador y un QUBO financiero resuelto con QAOA sobre la misma cadena. `[Quitad esta línea o moved lo que sí se entregue]`
 
-**`[Otros usos: COMPLETAR, por ejemplo las figuras del diagrama de fases]`.**
+
 
 **Trabajo del equipo:** elección del reto y del enfoque, la idea del semáforo, decisión de los experimentos (regímenes, tamaños y mitigaciones), ejecución en hardware, revisión del código y de los resultados, y comprobación de las cifras. Las cifras de este README deben coincidir con las tablas que generan los notebooks.
 
