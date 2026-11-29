@@ -1,7 +1,7 @@
 # Semáforo de fiabilidad: ¿cuándo podemos fiarnos de un ordenador cuántico?
 
 **Qiskit Fall Fest Madrid 2026 · Track 3 avanzado (BasQ × IBM Quantum): simulación hamiltoniana**
-Equipo 1: `[Carlos Bautista Merina, Iván Camacho Moya, Mario Córdoba Burgueño, Pablo Flores Álvarez, David González Molero, Mario del Rio Perez Agua, Alexandra Wightman Moreno.]`
+Equipo 1: `[Carlos Bautista Merino, Iván Camacho Moya, Mario Córdoba Burgueño, Pablo Flores Álvarez, David González Molero, Mario del Rio Perez Agua, Alexandra Wightman Moreno.]`
 
 ---
 
