@@ -1,1 +1,1 @@
-# Herramienta-fiabilidad-cu-ntica
+# Herramienta-fiabilidad-cuantica
